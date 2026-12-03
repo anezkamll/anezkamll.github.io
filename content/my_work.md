@@ -9,6 +9,7 @@ slug = "my_work"
 Originally, I joined Byro just for organizing the [Creative Bureaucracy Festival](https://www.creativebureaucracy.cz/). 
 When they started looking for a community person, it was a logical step forward for me. 
 So I joined the team, with a focus on setting up a community building strategy, utilizing existing community resources, and supporting community creators (our core members) in their initiatives.
+Along the way, my responsibilities expanded to include back office, tool management, and the optimization of internal processes.
 
 ### Community Builders Community
 In July 2024 I joined [Space Dog](https://www.spacedog.cz/), an organization standing behond the Community Builders (originally Czech Community of Community Builders). 
@@ -33,13 +34,14 @@ As an alumni, I joined [PyLadies CZ](https://pyladies.cz/) in 2017 as an organiz
 I am no longer active in the local community, only time time I still support the new generation of organizers if needed.
 
 ### Czech Python Community
-In addition to PyLadies, I am also an active member of the Czech Python Community, where I mostly help with organizing community events, such as Python Pizza, PyCamp, and previously also several editions of PyCon CZ.
+I am an active member of the Czech Python Community, where I mostly help with organizing community events, such as Python Pizza, PyCamp, and previously also several editions of PyCon CZ.
 
 ## Events
 
-### EuroPython 2025 Prague, 2026 Kraków
-After volunteering at EuroPython 2024, I was offered to cover the local Event Manager role for the EuroPython 2025 and then continue for 2026 as well.
-My responsibilities cover cooperation with the vendors, coordination or full organization of side events (Social Event, Speakers' Dinner), and supporting the volunteer-led Operations and Sponsors teams.   
+### EuroPython 2025 Prague, 2026 and 2027 Kraków
+After volunteering at EuroPython 2024, I was offered to cover the local Event Manager role for the EuroPython 2025 and then continue for the following editions as well.
+My responsibilities within EuroPython cover cooperation with the vendors, coordination or full organization of side events (Social Event, Speakers' Dinner), and supporting the volunteer-led Operations and Sponsors teams.   
+I also support the Board of the EuroPython Society with various operations tasks. 
 [EuroPython 2025 Prague & Remote](https://ep2025.europython.eu/)   
 [EuroPython 2026 Kraków](https://ep2026.europython.eu/)
 
@@ -116,6 +118,8 @@ In 2022, we handed over the project partly to People in Need and partly to the N
 
 ## Public presentations
 Here you can find recordings of my participations at various events.
+
+* [COSCUP 2024 - Keynote: What does it mean to be an open community?](https://www.youtube.com/watch?v=0J27v2wSkoE)
 
 * [FOSDEM 2024 - Where are the limits of open communities?](https://fosdem.org/2024/schedule/event/fosdem-2024-1690-where-are-the-limits-of-open-communities-/) [EN]
 
