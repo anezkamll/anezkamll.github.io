@@ -24,8 +24,9 @@ My role was to revive regular meetups in both Prague and Brno, and help to grow 
 
 ### Česko.Digital
 [Česko.Digital](https://cesko.digital/) was an NGO focused on guiding other non-profit organizations and public administrations through the process of digital transformation, and its goal was for them to be able to use the potential of digital technologies and thus increase their impact.   
-I covered mostly Community Operations there, as I helped to maintain and develop community tools, set up processes and strategies, and provided community and organization support.  
+Along with supporting various NGO projects, I covered mostly Community Operations, as I helped to maintain and develop community tools, set up processes and strategies, and provided community and organization support.  
 I also jumped in several times as a junior UX researcher when needed.
+Projects I participated in can be found [here](https://app.cesko.digital/people/recLy7kcNX0nnTOH3).
 
 ### Doughnut Czechia
 I joined the [Doughnut Czechia](https://www.doughnutczechia.cz/) collective to help with organization of their conference 3 Faces of Just Transition, and gradually became more involved in their other activities as well.    
