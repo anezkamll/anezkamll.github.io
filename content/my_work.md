@@ -23,13 +23,13 @@ My role was to revive regular meetups in both Prague and Brno, and help to grow 
 [Tech Execs](https://www.techexecutives.cz/) are another community from Space Dog portfolio. After our one-year cooperation within Community Builders, I was asked to join Tech Execs to map the community needs and help determine the community building strategy for the upcoming year.    
 
 ### Česko.Digital
-[Česko.Digital](https://cesko.digital/) is an NGO focused on guiding other non-profit organizations and public administrations through the process of digital transformation, and its goal is for them to be able to use the potential of digital technologies and thus increase their impact.   
+[Česko.Digital](https://cesko.digital/) was an NGO focused on guiding other non-profit organizations and public administrations through the process of digital transformation, and its goal was for them to be able to use the potential of digital technologies and thus increase their impact.   
 I covered mostly Community Operations there, as I helped to maintain and develop community tools, set up processes and strategies, and provided community and organization support.  
 I also jumped in several times as a junior UX researcher when needed.
 
 ### Doughnut Czechia
-After two years of 3 Faces of Just Transition conference, I became more involved in other activities of [Doughnut Czechia](https://www.doughnutczechia.cz/).    
-I am currently helping with developing an educational board game, and in creating and executing new community strategy.
+I joined the [Doughnut Czechia](https://www.doughnutczechia.cz/) collective to help with organization of their conference 3 Faces of Just Transition, and gradually became more involved in their other activities as well.    
+I have been helping with developing an educational board game, and in creating and executing new community strategy.
 
 ### PyLadies
 [PyLadies](https://pyladies.com/) is an international initiative which focuses on bringing more women to IT and IT to women and to become active participants in the Python open-source community. 
