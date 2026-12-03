@@ -29,8 +29,7 @@ I also jumped in several times as a junior UX researcher when needed.
 Projects I participated in can be found [here](https://app.cesko.digital/people/recLy7kcNX0nnTOH3).
 
 ### Doughnut Czechia
-I joined the [Doughnut Czechia](https://www.doughnutczechia.cz/) collective to help with organization of their conference 3 Faces of Just Transition, and gradually became more involved in their other activities as well.    
-I have been helping with developing an educational board game, and in creating and executing new community strategy.
+I joined the [Doughnut Czechia](https://www.doughnutczechia.cz/) collective to help with organization of their conference 3 Faces of Just Transition, and gradually became more involved in their other activities as well. I have been helping with developing an educational board game, and in creating and executing new community strategy.
 
 ### PyLadies
 [PyLadies](https://pyladies.com/) is an international initiative which focuses on bringing more women to IT and IT to women and to become active participants in the Python open-source community. 
