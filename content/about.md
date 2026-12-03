@@ -10,9 +10,9 @@ author = "Anežka Müller"
 I dedicate most of my my working and free time to communities – I am lucky that what I enjoy is also part of my livelihood.
 Community operations, community events, community building, community processes – you name it.
 
-In addition to that, I orginaze events of various types and sizes and occasionaly jump in as a project manager if needed.
+In addition to that, I orginaze events of various types and sizes and occasionaly jump in as a project manager, or UX researcher if needed.
 
-Currently, my main occupation is community of public servants around [Byro](https://www.byro.works/). I help with the community building strategy, community events, and I am supporting the core members in their activities. Occasionally, I help with serrvice design, and I am also responsible for back office, tools, and automations.
+Currently, my main occupation is community of public servants around [Byro](https://www.byro.works/). I help with the community building strategy, community events, and I am supporting the core members in their activities. I am also responsible for back office, tools, and automations, and sometimes I draw on my basics in UX research and service design.
 
 My biggest event gig has been [EuroPython](https://ep2026.europython.eu/). I joined the organizing team as an Event Manager for the 2025 edition in Prague, and our cooperation with EuroPython Society still continues. 
 
