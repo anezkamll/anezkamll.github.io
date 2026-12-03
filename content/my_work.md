@@ -5,6 +5,8 @@ slug = "my_work"
 
 [Communities](#communities) | [Events](#events) | [Projects](#projects) | [Public presentations](#public-presentations)
 
+---
+
 ## Communities
 
 ### Byro, community of public servants
