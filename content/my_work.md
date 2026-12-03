@@ -129,7 +129,7 @@ In 2022, we handed over the project partly to People in Need and partly to the N
 ## Public presentations
 Here you can find recordings of my participations at various events.
 
-* [COSCUP 2024 - Keynote: What does it mean to be an open community?](https://www.youtube.com/watch?v=0J27v2wSkoE)
+* [COSCUP 2024 - Keynote: What does it mean to be an open community?](https://www.youtube.com/watch?v=0J27v2wSkoE) [EN]
 
 * [FOSDEM 2024 - Where are the limits of open communities?](https://fosdem.org/2024/schedule/event/fosdem-2024-1690-where-are-the-limits-of-open-communities-/) [EN]
 
