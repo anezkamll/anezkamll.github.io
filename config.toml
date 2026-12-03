@@ -15,7 +15,7 @@ style = "github-dark"
   license = '<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA-4.0</a>'
   description = "Anežka's personal website"
   keywords = "infosite,personal"
-  avatarurl = "static/images/anezka_2.jpg"
+  avatarurl = "static/images/anezka_2.jpeg"
 
   faviconSVG = "/img/favicon.svg"
   favicon_32 = "/img/favicon-32x32.png"
