@@ -38,6 +38,8 @@ I am no longer active in the local community, only time time I still support the
 ### Czech Python Community
 I am an active member of the Czech Python Community, where I mostly help with organizing community events, such as Python Pizza, PyCamp, and previously also several editions of PyCon CZ.
 
+---
+
 ## Events
 
 ### EuroPython 2025 Prague, 2026 and 2027 Kraków
@@ -104,6 +106,8 @@ My work covered overall organization of small or mid-size local meetups, and als
 [TechSummit 2016](https://www.solarwindsmeetup.com/event/solarwinds-techsummit-2016/) \
 [TechSummit 2017, including 3 public workshops](https://www.solarwindsmeetup.com/event/innovation-uncaged-workshops/) 
 
+---
+
 ## Projects
 
 ### IT Fitness Test 
@@ -117,6 +121,8 @@ I help to connect various Czech technical communities and put their efforts toge
 The We Teach Online ([Učíme online](https://www.ucimeonline.cz/o-nas/)) project was created in the spring of 2020 as a community activity of the non-profit organization Česko.Digital in cooperation with the GUG.cz community, GEG ČR, Microsoft Student Training Center, Microsoft Innovative Educator Experts, Google ČR, Microsoft ČR and American Academy. \
 I sterted in January 2021 as a Project Manager and after several months moved to the coordinating and supportig role for a volunteer team who took over the main operation of the project.
 In 2022, we handed over the project partly to People in Need and partly to the National Pedagogical Institute of the Czech Republic. 
+
+---
 
 ## Public presentations
 Here you can find recordings of my participations at various events.
